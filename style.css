@@ -1,0 +1,16 @@
+/* descendent selector in css */
+div h2, h3{
+    color: red;
+}
+
+/* child selector */
+
+div >h2,p{
+    color: red;
+    font-family: Arial, Helvetica, sans-serif;
+}
+/* next sibling selector */
+h2+h3{
+    color: red;
+}
+
